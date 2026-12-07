@@ -1,0 +1,62 @@
+{% comment %}
+  Building section A-A, to scale vertically. Context: section (from building.elevation),
+  interactive (floors are links), animate (draw-in on load).
+{% endcomment %}
+<svg class="section-drawing{% if animate %} sec-animate{% endif %}" viewBox="0 0 {{ section.view_w }} {{ section.view_h }}" role="img" style="--count: {{ section.floors|length }}"
+     aria-label="Section through the building, drawn to scale vertically, from the basement at minus 3,600 millimetres to the terrace at plus 33,400 millimetres.">
+  <defs>
+    <pattern id="soil-hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line class="hatch-line" x1="0" y1="0" x2="0" y2="9"/>
+    </pattern>
+  </defs>
+
+  <rect class="sec-soil" x="{{ section.soil.x }}" y="{{ section.soil.y }}" width="{{ section.soil.w }}" height="{{ section.soil.h }}"/>
+
+  {% for f in section.floors %}
+  {% if interactive %}<a class="sec-link sec-floor use-{{ f.use_class }}" href="{% url 'floor_detail' f.code %}" style="--i: {{ f.index }}"
+     data-code="{{ f.code }}" data-title="{{ f.code }} - {{ f.name }}" data-use="{{ f.use_class }}" data-use-label="{{ f.use_label }}"
+     data-level="{{ f.level_label }} mm" data-height="{{ f.height_label }} mm" data-spaces="{{ f.space_count }}" data-area="{{ f.area_label }} m²"
+     aria-label="Floor {{ f.code }}, {{ f.name }}: level {{ f.level_label }} mm, {{ f.area_label }} square metres. Open floor.">
+  {% else %}<g class="sec-floor use-{{ f.use_class }}" style="--i: {{ f.index }}">{% endif %}
+    <rect class="sec-rect" x="{{ section.x0 }}" y="{{ f.y }}" width="{{ section.bw }}" height="{{ f.h }}"/>
+    <rect class="sec-strip" x="{{ section.x0 }}" y="{{ f.y }}" width="4" height="{{ f.h }}"/>
+    <text class="sec-code" x="{{ section.tx_code }}" y="{{ f.text_y }}" dominant-baseline="central">{{ f.code }}</text>
+    <text class="sec-name" x="{{ section.tx_name }}" y="{{ f.text_y }}" dominant-baseline="central">{{ f.name }}</text>
+    <text class="sec-area" x="{{ section.tx_area }}" y="{{ f.text_y }}" dominant-baseline="central">{{ f.area_label }} m²</text>
+  {% if interactive %}</a>{% else %}</g>{% endif %}
+  {% endfor %}
+
+  <line class="sec-ground" x1="{{ section.soil.x }}" x2="{{ section.soil.x2 }}" y1="{{ section.ground_y }}" y2="{{ section.ground_y }}"/>
+  <rect class="sec-slab" x="{{ section.slab.x }}" y="{{ section.slab.y }}" width="{{ section.slab.w }}" height="{{ section.slab.h }}"/>
+  <rect class="sec-machine" x="{{ section.machine.x }}" y="{{ section.machine.y }}" width="{{ section.machine.w }}" height="{{ section.machine.h }}"/>
+  <text class="sec-note" x="{{ section.machine.cx }}" y="{{ section.machine.cy }}" dominant-baseline="central">Lift machine room</text>
+
+  <g class="sec-extras">
+    <g class="sec-datum">
+      {% for f in section.floors %}
+      <line x1="{{ section.datum_x1 }}" x2="{{ section.datum_x2 }}" y1="{{ f.ffl_y }}" y2="{{ f.ffl_y }}"/>
+      <text x="{{ section.datum_text_x }}" y="{{ f.ffl_y }}">{{ f.level_label }}</text>
+      {% endfor %}
+      <line x1="{{ section.datum_x1 }}" x2="{{ section.datum_x2 }}" y1="{{ section.terrace.y }}" y2="{{ section.terrace.y }}"/>
+      <text x="{{ section.datum_text_x }}" y="{{ section.terrace.y }}">{{ section.terrace.label }}</text>
+      <polygon points="{{ section.marker_ground }}"/>
+      <polygon points="{{ section.marker_terrace }}"/>
+    </g>
+
+    <g class="sec-dim">
+      <line x1="{{ section.chain_x }}" x2="{{ section.chain_x }}" y1="{{ section.terrace.y }}" y2="{{ section.bottom_y }}"/>
+      <line x1="{{ section.ext_x1 }}" x2="{{ section.ext_x2 }}" y1="{{ section.terrace.y }}" y2="{{ section.terrace.y }}"/>
+      <line x1="{{ section.tick_x1 }}" x2="{{ section.tick_x2 }}" y1="{{ section.terrace.y }}" y2="{{ section.terrace.y }}"/>
+      {% for f in section.floors %}
+      <line x1="{{ section.ext_x1 }}" x2="{{ section.ext_x2 }}" y1="{{ f.ffl_y }}" y2="{{ f.ffl_y }}"/>
+      <line x1="{{ section.tick_x1 }}" x2="{{ section.tick_x2 }}" y1="{{ f.ffl_y }}" y2="{{ f.ffl_y }}"/>
+      <text x="{{ section.chain_label_x }}" y="{{ f.text_y }}">{{ f.height_label }}</text>
+      {% endfor %}
+
+      <line class="total-line" x1="{{ section.total.x }}" x2="{{ section.total.x }}" y1="{{ section.total.y1 }}" y2="{{ section.total.y2 }}"/>
+      <line class="total-line" x1="{{ section.total.tick_x1 }}" x2="{{ section.total.tick_x2 }}" y1="{{ section.total.y1 }}" y2="{{ section.total.y1 }}"/>
+      <line class="total-line" x1="{{ section.total.tick_x1 }}" x2="{{ section.total.tick_x2 }}" y1="{{ section.total.y2 }}" y2="{{ section.total.y2 }}"/>
+      <text class="total" x="{{ section.total.label_x }}" y="{{ section.total.mid_y }}" transform="rotate(-90 {{ section.total.label_x }} {{ section.total.mid_y }})">{{ section.total.label }}</text>
+    </g>
+  </g>
+</svg>

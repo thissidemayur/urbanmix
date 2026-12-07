@@ -1,0 +1,97 @@
+{% extends "building/base.html" %}
+{% load portal_tags %}
+
+{% block title %}Floor {{ floor.code }} - {{ PROJECT_META.title }}{% endblock %}
+
+{% block content %}
+<div class="container page">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{% url 'floor_list' %}">Floors</a>{% icon 'chevron-right' 'icon-sm' %}<span aria-current="page">Floor {{ floor.code }}</span>
+  </nav>
+  <header class="page-head">
+    <div>
+      <h1>{{ floor.code }}: {{ floor.name }}</h1>
+      <p class="row" style="margin-top:10px">
+        <span class="badge use-{{ floor.use_type|lower }}">{{ floor.get_use_type_display }}</span>
+        <span>Level <b class="num">{{ floor.level_mm|level }} mm</b></span>
+        <span>Height <b class="num">{{ floor.height_mm|num }} mm</b></span>
+      </p>
+    </div>
+    {% if user.is_staff %}
+    <a class="btn btn-primary" href="{% url 'space_add' %}?floor={{ floor.code }}">{% icon 'plus' %} Add space</a>
+    {% endif %}
+  </header>
+
+  <div class="stack stack-lg">
+    <div class="kpis compact" aria-label="Totals for the spaces shown">
+      {% include "building/partials/_kpi.html" with label="Spaces shown" value=total_spaces %}
+      {% include "building/partials/_kpi.html" with label="Area shown (m²)" value=total_area_sqm|num:1 %}
+      {% include "building/partials/_kpi.html" with label="Space types" value=space_types_count %}
+      {% if floor.use_type == 'RESIDENTIAL' %}
+      {% include "building/partials/_kpi.html" with label="Apartments" value=apartment_count use="use-residential" %}
+      {% endif %}
+    </div>
+
+    <div>
+      <p class="label" style="margin-bottom:10px" id="filter-label">Filter by space type</p>
+      <div class="chips" role="group" aria-labelledby="filter-label">
+        <a class="chip{% if not selected %} active{% endif %}" href="?"{% if not selected %} aria-current="true"{% endif %}>All types</a>
+        {% for chip in chips %}
+        <a class="chip{% if chip.value == selected %} active{% endif %}" href="?kind={{ chip.value }}"{% if chip.value == selected %} aria-current="true"{% endif %}>{{ chip.label }} <small>{{ chip.count }}</small></a>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="split">
+      <section aria-label="Spaces on this floor">
+        {% if spaces %}
+        <div class="table-wrap">
+          <table class="table" id="spaces-table">
+            <thead>
+              <tr><th scope="col">Unit</th><th scope="col">Name</th><th scope="col">Type</th><th scope="col" class="r">Width (mm)</th><th scope="col" class="r">Depth (mm)</th><th scope="col" class="r">Area (m²)</th>{% if user.is_staff %}<th scope="col"><span class="sr-only">Actions</span></th>{% endif %}</tr>
+            </thead>
+            <tbody>
+              {% for space in spaces %}
+              <tr>
+                <td>{% if space.unit_code %}<b>{{ space.unit_code }}</b>{% else %}<span class="muted">-</span>{% endif %}</td>
+                <td>{{ space.name }}</td>
+                <td><span class="badge k-{{ space.kind }}">{{ space.get_kind_display }}</span></td>
+                <td class="num r">{{ space.width_mm|num }}</td>
+                <td class="num r">{{ space.depth_mm|num }}</td>
+                <td class="num r">{{ space.area_sqm|num:1 }}</td>
+                {% if user.is_staff %}<td class="r"><a class="btn btn-secondary btn-sm" href="{% url 'space_edit' space.pk %}">{% icon 'edit' 'icon-sm' %} Edit</a></td>{% endif %}
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% else %}
+        <div class="card empty">{% icon 'table' %}<strong>No spaces to show</strong><p>This floor has no spaces of the selected type.</p></div>
+        {% endif %}
+      </section>
+
+      <aside class="card" aria-labelledby="blocks-title">
+        <div class="card-head"><h3 id="blocks-title">Plan blocks</h3><p>Sized by area</p></div>
+        {% if spaces %}
+        <div class="blocks">
+          {% for space in spaces %}
+          {% if user.is_staff %}<a class="block k-{{ space.kind }}" href="{% url 'space_edit' space.pk %}" style="--w: {{ space.weight }}; --b: {{ space.basis }}px" title="{{ space.name }}: {{ space.width_mm }} x {{ space.depth_mm }} mm">
+          {% else %}<div class="block k-{{ space.kind }}" style="--w: {{ space.weight }}; --b: {{ space.basis }}px" title="{{ space.name }}: {{ space.width_mm }} x {{ space.depth_mm }} mm">{% endif %}
+            <b>{% if space.unit_code %}<span class="unit">{{ space.unit_code }}</span>{% endif %}{{ space.name }}</b>
+            <span>{{ space.area_sqm|num:1 }} m²</span>
+          {% if user.is_staff %}</a>{% else %}</div>{% endif %}
+          {% endfor %}
+        </div>
+        {% else %}
+        <p class="muted">Nothing to draw.</p>
+        {% endif %}
+      </aside>
+    </div>
+  </div>
+
+  <nav class="floor-nav" aria-label="Neighbouring floors">
+    {% if prev_floor %}<a class="btn btn-secondary" href="{% url 'floor_detail' prev_floor.code %}">{% icon 'chevron-left' %} Floor below: {{ prev_floor.code }}</a>{% else %}<span></span>{% endif %}
+    {% if next_floor %}<a class="btn btn-secondary" href="{% url 'floor_detail' next_floor.code %}">Floor above: {{ next_floor.code }} {% icon 'chevron-right' %}</a>{% endif %}
+  </nav>
+</div>
+{% endblock %}

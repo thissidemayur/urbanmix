@@ -1,0 +1,43 @@
+{% extends "building/base.html" %}
+{% load portal_tags %}
+
+{% block title %}Floors - {{ PROJECT_META.title }}{% endblock %}
+
+{% block content %}
+<div class="container page">
+  <header class="page-head">
+    <div>
+      <h1>Floors</h1>
+      <p>{{ rows|length }} levels, top floor first. Open a floor to see its spaces.</p>
+    </div>
+    {% if user.is_staff %}<a class="btn btn-primary" href="{% url 'space_add' %}">{% icon 'plus' %} Add space</a>{% endif %}
+  </header>
+
+  {% if rows %}
+  <ul class="stack-list" aria-label="Building floors, top to bottom">
+    {% for row in rows %}
+    <li>
+      <a class="stack-row use-{{ row.floor.use_type|lower }}" href="{% url 'floor_detail' row.floor.code %}" aria-label="Floor {{ row.floor.code }}, {{ row.floor.name }}">
+        <div class="stack-datum"><b>{{ row.floor.code }}</b>{{ row.floor.level_mm|level }}</div>
+        <div class="stack-bar" aria-hidden="true"></div>
+        <div class="stack-main">
+          <strong>{{ row.floor.name }}</strong>
+          <div class="meta">
+            <span class="badge use-{{ row.floor.use_type|lower }}">{{ row.floor.get_use_type_display }}</span>
+            <span>Height {{ row.floor.height_mm|num }} mm</span>
+          </div>
+        </div>
+        <div class="stack-figs"><b>{{ row.area_sqm|num:1 }} m²</b><span>{{ row.space_count }} spaces</span></div>
+        {% icon 'chevron-right' %}
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <div class="card empty">
+    {% icon 'layers' %}<strong>No floors yet</strong>
+    <p>Run <code>python manage.py seed_demo_data</code> to load the building.</p>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

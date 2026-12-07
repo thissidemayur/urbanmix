@@ -1,0 +1,10 @@
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <strong>{{ PROJECT_META.title }}</strong>
+      <p>Built by {% for name in PROJECT_META.team %}<strong>{{ name }}</strong>{% if not forloop.last %} and {% endif %}{% endfor %}.</p>
+      <p class="muted">{{ PROJECT_META.programme }}, {{ PROJECT_META.university }}{% if PROJECT_META.supervisor %}. Supervisor: {{ PROJECT_META.supervisor }}{% endif %}</p>
+    </div>
+    <p class="fine">All dimensions are academic assumptions in millimetres, not certified architectural or structural values. The portal has no live connection to Autodesk Revit.</p>
+  </div>
+</footer>

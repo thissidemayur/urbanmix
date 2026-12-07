@@ -1,0 +1,42 @@
+{% load static portal_tags %}<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ PROJECT_META.subtitle }} - floors, spaces, parking bays and EV chargers of a B+G+9 building.">
+  <meta name="color-scheme" content="light dark">
+  <title>{% block title %}{{ PROJECT_META.subtitle }}{% endblock %}</title>
+  <link rel="icon" type="image/svg+xml" href="{% static 'building/img/logo.svg' %}">
+  {# Runs before first paint so the saved theme never flashes. Also marks the page as JS-enabled. #}
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var t = localStorage.getItem('portal-theme');
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        root.setAttribute('data-theme', t);
+      } catch (e) { /* storage blocked: keep light */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="{% static 'building/css/portal.css' %}">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  {% include "building/partials/_icons.html" %}
+  {% include "building/partials/_navbar.html" %}
+  {% include "building/partials/_messages.html" %}
+
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+
+  {% block footer %}{% include "building/partials/_footer.html" %}{% endblock %}
+
+  <script src="{% static 'building/js/portal.js' %}"></script>
+  {% block extra_js %}{% endblock %}
+</body>
+</html>

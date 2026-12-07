@@ -1,0 +1,4251 @@
+{
+  "plot": {
+    "w": 40000,
+    "d": 45000
+  },
+  "floors": [
+    {
+      "code": "B1",
+      "name": "Basement",
+      "use": "PARKING",
+      "level": -3600,
+      "height": 3600,
+      "spaces": [
+        {
+          "name": "Domestic UG Water Tank",
+          "kind": "service",
+          "w": 10500,
+          "d": 4500
+        },
+        {
+          "name": "Fire Water Tank",
+          "kind": "service",
+          "w": 12500,
+          "d": 4500
+        },
+        {
+          "name": "Pump Room",
+          "kind": "service",
+          "w": 2500,
+          "d": 4500
+        },
+        {
+          "name": "EV / LT Panel Room",
+          "kind": "service",
+          "w": 2500,
+          "d": 9700
+        },
+        {
+          "name": "Ramp (1:8, 6000 wide)",
+          "kind": "circ",
+          "w": 6000,
+          "d": 27600
+        },
+        {
+          "name": "Ramp Landing",
+          "kind": "circ",
+          "w": 6000,
+          "d": 3900
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lifts L1-L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 7000
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "G",
+      "name": "Ground Floor",
+      "use": "COMMERCIAL",
+      "level": 0,
+      "height": 4200,
+      "spaces": [
+        {
+          "name": "Retail Shop G1",
+          "kind": "shop",
+          "w": 10000,
+          "d": 11900
+        },
+        {
+          "name": "Entrance Lobby & Reception",
+          "kind": "lobby",
+          "w": 10000,
+          "d": 11900
+        },
+        {
+          "name": "Retail Shop G2",
+          "kind": "shop",
+          "w": 10000,
+          "d": 11900
+        },
+        {
+          "name": "Retail Shop G3",
+          "kind": "shop",
+          "w": 7500,
+          "d": 9000
+        },
+        {
+          "name": "Retail Shop G4",
+          "kind": "shop",
+          "w": 7500,
+          "d": 9000
+        },
+        {
+          "name": "Cafe / Restaurant G5",
+          "kind": "shop",
+          "w": 15000,
+          "d": 11900
+        },
+        {
+          "name": "Retail Shop G6",
+          "kind": "shop",
+          "w": 7500,
+          "d": 6000
+        },
+        {
+          "name": "Public Toilets",
+          "kind": "bath",
+          "w": 7500,
+          "d": 5900
+        },
+        {
+          "name": "Transformer / LT Room",
+          "kind": "service",
+          "w": 7500,
+          "d": 5900
+        },
+        {
+          "name": "Garbage & Store",
+          "kind": "service",
+          "w": 7500,
+          "d": 6000
+        },
+        {
+          "name": "Exit Passage West",
+          "kind": "circ",
+          "w": 7500,
+          "d": 2000
+        },
+        {
+          "name": "Exit Passage East",
+          "kind": "circ",
+          "w": 7500,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "1",
+      "name": "First Floor",
+      "use": "COMMERCIAL",
+      "level": 4200,
+      "height": 3600,
+      "spaces": [
+        {
+          "name": "Office Suite O1",
+          "kind": "office",
+          "w": 15000,
+          "d": 11900
+        },
+        {
+          "name": "Office Suite O2",
+          "kind": "office",
+          "w": 15000,
+          "d": 11900
+        },
+        {
+          "name": "Small Office O3",
+          "kind": "office",
+          "w": 7500,
+          "d": 9000
+        },
+        {
+          "name": "Small Office O4",
+          "kind": "office",
+          "w": 7500,
+          "d": 9000
+        },
+        {
+          "name": "Clinic / Office O5",
+          "kind": "office",
+          "w": 15000,
+          "d": 11900
+        },
+        {
+          "name": "Office O6",
+          "kind": "office",
+          "w": 7500,
+          "d": 6000
+        },
+        {
+          "name": "Toilets",
+          "kind": "bath",
+          "w": 7500,
+          "d": 5900
+        },
+        {
+          "name": "IT / Electrical Room",
+          "kind": "service",
+          "w": 7500,
+          "d": 5900
+        },
+        {
+          "name": "Pantry & Store",
+          "kind": "service",
+          "w": 7500,
+          "d": 6000
+        },
+        {
+          "name": "Exit Passage West",
+          "kind": "circ",
+          "w": 7500,
+          "d": 2000
+        },
+        {
+          "name": "Exit Passage East",
+          "kind": "circ",
+          "w": 7500,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "2",
+      "name": "Residential Floor 2",
+      "use": "RESIDENTIAL",
+      "level": 7800,
+      "height": 3200,
+      "spaces": [
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "A",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "A",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "B",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "B",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "C",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "C",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "D",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "D",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "E",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "F",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "3",
+      "name": "Residential Floor 3",
+      "use": "RESIDENTIAL",
+      "level": 11000,
+      "height": 3200,
+      "spaces": [
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "A",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "A",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "B",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "B",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "C",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "C",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "D",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "D",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "E",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "F",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "4",
+      "name": "Residential Floor 4",
+      "use": "RESIDENTIAL",
+      "level": 14200,
+      "height": 3200,
+      "spaces": [
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "A",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "A",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "B",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "B",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "C",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "C",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "D",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "D",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "E",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "F",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "5",
+      "name": "Residential Floor 5",
+      "use": "RESIDENTIAL",
+      "level": 17400,
+      "height": 3200,
+      "spaces": [
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "A",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "A",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "B",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "B",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "C",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "C",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "D",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "D",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "E",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "F",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "6",
+      "name": "Residential Floor 6",
+      "use": "RESIDENTIAL",
+      "level": 20600,
+      "height": 3200,
+      "spaces": [
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "A",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "A",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "B",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "B",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "C",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "C",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "D",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "D",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "E",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "F",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "7",
+      "name": "Residential Floor 7",
+      "use": "RESIDENTIAL",
+      "level": 23800,
+      "height": 3200,
+      "spaces": [
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "A",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "A",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "B",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "B",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "C",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "C",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "D",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "D",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "E",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "F",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "8",
+      "name": "Residential Floor 8",
+      "use": "RESIDENTIAL",
+      "level": 27000,
+      "height": 3200,
+      "spaces": [
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "A",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "A",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "B",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "B",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "C",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "C",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "D",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "D",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "E",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "F",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    },
+    {
+      "code": "9",
+      "name": "Residential Floor 9",
+      "use": "RESIDENTIAL",
+      "level": 30200,
+      "height": 3200,
+      "spaces": [
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "A",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "A",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "A",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "A",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "A",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "A",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "B",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "B",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "B",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "B",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "B",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "B",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "C",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "C",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "C",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "C",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "C",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "C",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 5500
+        },
+        {
+          "name": "Dining",
+          "kind": "living",
+          "unit": "D",
+          "w": 6500,
+          "d": 2500
+        },
+        {
+          "name": "Master Bedroom",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4000,
+          "d": 5500
+        },
+        {
+          "name": "Bedroom 3",
+          "kind": "bed",
+          "unit": "D",
+          "w": 4500,
+          "d": 3900
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Foyer & Hall",
+          "kind": "living",
+          "unit": "D",
+          "w": 4000,
+          "d": 3900
+        },
+        {
+          "name": "Master Bath",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Walk-in Closet",
+          "kind": "bath",
+          "unit": "D",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "D",
+          "w": 2500,
+          "d": 2500
+        },
+        {
+          "name": "Ventilation Shaft",
+          "kind": "shaft",
+          "unit": "D",
+          "w": 2500,
+          "d": 3900
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "E",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "E",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "E",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "E",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Living / Dining",
+          "kind": "living",
+          "unit": "F",
+          "w": 4500,
+          "d": 4500
+        },
+        {
+          "name": "Bedroom 1",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3500
+        },
+        {
+          "name": "Bedroom 2",
+          "kind": "bed",
+          "unit": "F",
+          "w": 4500,
+          "d": 3000
+        },
+        {
+          "name": "Kitchen",
+          "kind": "kitchen",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Bath 1",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Bath 2",
+          "kind": "bath",
+          "unit": "F",
+          "w": 3000,
+          "d": 3000
+        },
+        {
+          "name": "Foyer",
+          "kind": "living",
+          "unit": "F",
+          "w": 3000,
+          "d": 2500
+        },
+        {
+          "name": "Corridor (N)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Corridor (S)",
+          "kind": "circ",
+          "w": 15000,
+          "d": 2000
+        },
+        {
+          "name": "Stair S1",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Stair S2",
+          "kind": "core",
+          "w": 4000,
+          "d": 7000
+        },
+        {
+          "name": "Lift L1",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Lift L2",
+          "kind": "core",
+          "w": 2250,
+          "d": 2300
+        },
+        {
+          "name": "Fire Lift L3",
+          "kind": "core",
+          "w": 2250,
+          "d": 2400
+        },
+        {
+          "name": "Lift Lobby",
+          "kind": "circ",
+          "w": 2500,
+          "d": 7000
+        },
+        {
+          "name": "Services Shaft",
+          "kind": "service",
+          "w": 2250,
+          "d": 7000
+        }
+      ]
+    }
+  ],
+  "parking": [
+    {
+      "no": 1,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 2,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 3,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 4,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 5,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 6,
+      "type": "EV",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 7,
+      "type": "EV",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 8,
+      "type": "EV",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 9,
+      "type": "EV",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 10,
+      "type": "ACC",
+      "w": 3600,
+      "l": 5500
+    },
+    {
+      "no": 11,
+      "type": "ACC",
+      "w": 3600,
+      "l": 5500
+    },
+    {
+      "no": 12,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 13,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 14,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 15,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 16,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 17,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 18,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 19,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 20,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 21,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 22,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 23,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 24,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    },
+    {
+      "no": 25,
+      "type": "STD",
+      "w": 2500,
+      "l": 5500
+    }
+  ]
+}

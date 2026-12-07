@@ -1,0 +1,84 @@
+{% extends "building/base.html" %}
+{% load portal_tags %}
+
+{% block title %}{% if editing %}Edit space{% else %}Add space{% endif %} - {{ PROJECT_META.title }}{% endblock %}
+
+{% block content %}
+<div class="container page">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="{% url 'floor_list' %}">Floors</a>{% icon 'chevron-right' 'icon-sm' %}<span aria-current="page">{% if editing %}Edit space{% else %}Add space{% endif %}</span>
+  </nav>
+  <header class="page-head">
+    <div>
+      <h1>{% if editing %}Edit space{% else %}Add space{% endif %}</h1>
+      <p>{% if editing %}Changing {{ space.name }} on floor {{ space.floor.code }}.{% else %}Create a room, shop or plant space on a floor. Sizes are in millimetres.{% endif %}</p>
+    </div>
+  </header>
+
+  <div class="form-layout">
+    {# novalidate: the server explains every problem next to its field (report test TC-M06) #}
+    <form method="post" class="card" novalidate>
+      {% csrf_token %}
+      {% if form.non_field_errors %}<div class="alert" role="alert" style="margin-bottom:18px">{{ form.non_field_errors }}</div>{% endif %}
+
+      <div class="form-grid">
+        <div class="field span-2{% if form.floor.errors %} has-error{% endif %}">
+          <label for="{{ form.floor.id_for_label }}">Floor</label>
+          {{ form.floor }}
+          {{ form.floor.errors }}
+        </div>
+        <div class="field{% if form.name.errors %} has-error{% endif %}">
+          <label for="{{ form.name.id_for_label }}">Name</label>
+          {{ form.name }}
+          {{ form.name.errors }}
+        </div>
+        <div class="field{% if form.kind.errors %} has-error{% endif %}">
+          <label for="{{ form.kind.id_for_label }}">Type</label>
+          {{ form.kind }}
+          {{ form.kind.errors }}
+        </div>
+        <div class="field{% if form.unit_code.errors %} has-error{% endif %}">
+          <label for="{{ form.unit_code.id_for_label }}">Apartment letter</label>
+          {{ form.unit_code }}
+          {{ form.unit_code.errors }}
+          <span class="hint">A to F. Required for living, bedroom and kitchen spaces on residential floors; leave empty elsewhere.</span>
+        </div>
+        <div class="field{% if form.revit_element_id.errors %} has-error{% endif %}">
+          <label for="{{ form.revit_element_id.id_for_label }}">Revit element ID</label>
+          {{ form.revit_element_id }}
+          {{ form.revit_element_id.errors }}
+          <span class="hint">Links the space to its Revit room.</span>
+        </div>
+        <div class="field{% if form.width_mm.errors %} has-error{% endif %}">
+          <label for="{{ form.width_mm.id_for_label }}">Width (mm)</label>
+          {{ form.width_mm }}
+          {{ form.width_mm.errors }}
+          <span class="hint">At least 500.</span>
+        </div>
+        <div class="field{% if form.depth_mm.errors %} has-error{% endif %}">
+          <label for="{{ form.depth_mm.id_for_label }}">Depth (mm)</label>
+          {{ form.depth_mm }}
+          {{ form.depth_mm.errors }}
+          <span class="hint">At least 500.</span>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">{% icon 'check' %} Save space</button>
+        {% if editing %}
+        <a href="{% url 'floor_detail' space.floor.code %}" class="btn btn-secondary">Cancel</a>
+        {% else %}
+        <a href="{% url 'floor_list' %}" class="btn btn-secondary">Cancel</a>
+        {% endif %}
+      </div>
+    </form>
+
+    <aside class="card preview" data-area-preview aria-label="Live preview">
+      <h3 style="margin-bottom:14px">Live preview</h3>
+      <div class="figure"><div class="room" data-room aria-hidden="true"></div></div>
+      <div class="big" data-area-out aria-live="polite">-</div>
+      <p class="hint" data-dims-out>Enter a width and a depth</p>
+    </aside>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% load portal_tags %}
+{% if messages %}
+<div class="flash-area" role="status" aria-live="polite">
+  {% for message in messages %}
+  <div class="flash {{ message.level_tag }}">
+    {% if message.level_tag == 'success' %}{% icon 'check-circle' %}{% elif message.level_tag == 'error' %}{% icon 'x-circle' %}{% elif message.level_tag == 'warning' %}{% icon 'alert' %}{% else %}{% icon 'info' %}{% endif %}
+    <div class="msg">{{ message }}</div>
+  </div>
+  {% endfor %}
+</div>
+{% endif %}

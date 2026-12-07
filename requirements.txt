@@ -1,0 +1,2 @@
+# The only dependency. Django 6 needs Python 3.12+; Django 5.x runs on Python 3.10+.
+Django>=5.0,<7.0

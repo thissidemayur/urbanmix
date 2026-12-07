@@ -1,0 +1,154 @@
+{% extends "building/base.html" %}
+{% load static portal_tags %}
+
+{% block title %}{{ PROJECT_META.title }} - {{ PROJECT_META.subtitle }}{% endblock %}
+
+{% block content %}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div>
+      <p class="badge plain role-viewer badge-line">{{ PROJECT_META.programme }} project, {{ PROJECT_META.university }}</p>
+      <h1 id="hero-title">Every floor, space and EV bay of the B+G+9 building, in one portal.</h1>
+      <p class="lead">
+        Built for the {{ PROJECT_META.title }}: the floors, spaces, parking bays and chargers of one centrally
+        located mixed-use building, checked against the design rules and shared through role-based access.
+      </p>
+      <div class="actions">
+        {% if user.is_authenticated %}
+        <a class="btn btn-primary btn-lg" href="{% url 'dashboard' %}">Open dashboard {% icon 'arrow-right' %}</a>
+        <a class="btn btn-secondary btn-lg" href="{% url 'floor_list' %}">Browse floors</a>
+        {% else %}
+        <a class="btn btn-primary btn-lg" href="{% url 'login' %}">Log in {% icon 'arrow-right' %}</a>
+        {% if ALLOW_SIGNUP %}<a class="btn btn-secondary btn-lg" href="{% url 'signup' %}">Create viewer account</a>{% endif %}
+        {% endif %}
+      </div>
+    </div>
+
+    <figure class="hero-figure">
+      {% include "building/partials/_section_drawing.html" with animate=True %}
+      <figcaption>Section A-A drawn from the design data, to scale vertically (levels in mm). An illustration, not a Revit view.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="container" aria-label="Key design figures">
+  <dl class="titleblock">
+    <div><dt>Levels</dt><dd class="big">{{ design_facts.levels }}</dd></div>
+    <div><dt>Apartments</dt><dd class="big">{{ design_facts.apartments }}</dd></div>
+    <div><dt>Car bays</dt><dd class="big">{{ design_facts.bays }}</dd></div>
+    <div><dt>EV chargers</dt><dd class="big">{{ design_facts.ev_bays }}</dd></div>
+    <div><dt>Area per floor</dt><dd class="big">{{ design_facts.area_per_floor|num:1 }} m²</dd></div>
+    <div><dt>Spaces</dt><dd class="big">{{ design_facts.spaces }}</dd></div>
+  </dl>
+</section>
+
+<section class="section" aria-labelledby="flow-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="flow-title">From Revit to the browser</h2>
+      <p>The only link between Revit and the portal is a room schedule that you export and import yourself.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Model in Revit</h3><p>Create rooms with the parameters PortalKind, UnitCode, Width and Depth. Set the project units to millimetres.</p></li>
+      <li><h3>Export the schedule</h3><p>Export the room schedule as CSV with the columns <code>floor_code, name, kind, unit_code, width_mm, depth_mm, revit_element_id</code>.</p></li>
+      <li><h3>Import into Django</h3><p>Run <code>python manage.py import_revit_schedule file.csv</code>. Each row is validated; bad rows are reported with their line number.</p></li>
+      <li><h3>View in the portal</h3><p>New and updated spaces appear on their floor page, and the dashboard totals follow.</p></li>
+    </ol>
+    <p class="note">The CSV is the only link. There is no live Revit connection, no .rvt parsing and no 3D viewer.</p>
+  </div>
+</section>
+
+<section class="section alt" aria-labelledby="modules-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="modules-title">What is inside</h2>
+      <p>Pages for everyone who logs in, and a few extra tools for building managers.</p>
+    </div>
+    <ul class="modules">
+      <li><a class="module" href="{% url 'dashboard' %}">{% icon 'dashboard' %}<div><h3>Dashboard</h3><p>Totals, an interactive building section, area charts and a floor-wise table.</p></div>{% icon 'chevron-right' 'go' %}</a></li>
+      <li><a class="module" href="{% url 'floor_list' %}">{% icon 'layers' %}<div><h3>Floors and spaces</h3><p>All 11 levels top to bottom. Filter each floor by space type and see every room's size.</p></div>{% icon 'chevron-right' 'go' %}</a></li>
+      <li><a class="module" href="{% url 'parking' %}">{% icon 'car' %}<div><h3>Parking and EV charging</h3><p>The 25-bay basement map with each charger's status.</p></div>{% icon 'chevron-right' 'go' %}</a></li>
+      <li><a class="module" href="{% url 'space_add' %}">{% icon 'plus' %}<div><h3>Add and edit spaces</h3><p>A validated form with a live area preview. Managers only.</p></div>{% icon 'chevron-right' 'go' %}</a></li>
+      <li><a class="module" href="{% url 'admin:index' %}">{% icon 'sliders' %}<div><h3>Django admin</h3><p>Full control of every table and every user. Managers only.</p></div>{% icon 'chevron-right' 'go' %}</a></li>
+      <li><a class="module" href="{% url 'summary_json' %}">{% icon 'code' %}<div><h3>JSON summary</h3><p><code>/api/summary/</code> returns the live counts for scripts and tools.</p></div>{% icon 'chevron-right' 'go' %}</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="roles-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="roles-title">Who can do what</h2>
+      <p>Two roles. New sign-ups are viewers; a manager can promote a user in the admin by ticking "Staff status".</p>
+    </div>
+    <div class="table-wrap">
+      <table class="table roles">
+        <caption class="sr-only">Permissions of the Viewer and Manager roles</caption>
+        <thead><tr><th scope="col">Capability</th><th scope="col">Viewer</th><th scope="col">Manager</th></tr></thead>
+        <tbody>
+          <tr><td>Dashboard, floors, floor details and parking</td><td class="yes">{% icon 'check' %}<span class="sr-only">Yes</span></td><td class="yes">{% icon 'check' %}<span class="sr-only">Yes</span></td></tr>
+          <tr><td>Update an EV charger's status</td><td class="no">No</td><td class="yes">{% icon 'check' %}<span class="sr-only">Yes</span></td></tr>
+          <tr><td>Add and edit spaces</td><td class="no">No</td><td class="yes">{% icon 'check' %}<span class="sr-only">Yes</span></td></tr>
+          <tr><td>Django admin and the CSV import command</td><td class="no">No</td><td class="yes">{% icon 'check' %}<span class="sr-only">Yes</span></td></tr>
+          <tr><td>Delete spaces</td><td class="no">No</td><td>Admin only</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" aria-labelledby="limits-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="limits-title">What this portal does not do</h2>
+      <p>These limits are part of the project, and the report states them too.</p>
+    </div>
+    <ul class="limits">
+      <li><b>No live Revit connection.</b> CSV export and import is the only link.</li>
+      <li><b>No 3D viewer.</b> The drawing above is an SVG made from the design data.</li>
+      <li><b>No .rvt parsing.</b> The portal never opens Revit files.</li>
+      <li><b>Assumed dimensions.</b> Every millimetre value is an academic assumption.</li>
+      <li><b>{{ design_facts.bays }} bays for {{ design_facts.apartments }} apartments</b> is about 0.5 bays per apartment, a limit of the one-basement brief.</li>
+      <li><b>One user at a time.</b> SQLite is used, not PostgreSQL.</li>
+      <li><b>No REST API.</b> Only the login-protected summary endpoint.</li>
+      <li><b>Out of scope:</b> cost, energy, structural and MEP calculations.</li>
+      <li><b>No delete button.</b> Spaces can only be deleted in the admin.</li>
+      <li><b>590 spaces instead of {{ design_facts.spaces }}?</b> That means the sample CSV was imported, which is expected.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="team-title">
+  <div class="container">
+    <div class="section-head">
+      <h2 id="team-title">Team and stack</h2>
+    </div>
+    <div class="team">
+      {% for name in PROJECT_META.team %}
+      <div class="person"><span class="avatar" aria-hidden="true">{{ name|first }}</span><div><strong>{{ name }}</strong><span>{{ PROJECT_META.programme }}, {{ PROJECT_META.university }}</span></div></div>
+      {% endfor %}
+      {% if PROJECT_META.supervisor %}
+      <div class="person"><span class="avatar" aria-hidden="true">{{ PROJECT_META.supervisor|first }}</span><div><strong>{{ PROJECT_META.supervisor }}</strong><span>Supervisor</span></div></div>
+      {% endif %}
+    </div>
+    <ul class="tech" style="margin-top: 20px" aria-label="Technology used">
+      <li>Python 3.12+</li><li>Django</li><li>SQLite</li><li>HTML and CSS</li><li>Vanilla JavaScript</li><li>Chart.js</li><li>Autodesk Revit (modelling)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section alt cta" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title">See the building floor by floor</h2>
+    <p>Log in as a viewer to explore, or as a manager to add spaces and update chargers.</p>
+    <div class="actions">
+      {% if user.is_authenticated %}
+      <a class="btn btn-primary btn-lg" href="{% url 'dashboard' %}">Go to the dashboard</a>
+      {% else %}
+      <a class="btn btn-primary btn-lg" href="{% url 'login' %}">Log in</a>
+      {% if ALLOW_SIGNUP %}<a class="btn btn-secondary btn-lg" href="{% url 'signup' %}">Create viewer account</a>{% endif %}
+      {% endif %}
+    </div>
+  </div>
+</section>
+{% endblock %}

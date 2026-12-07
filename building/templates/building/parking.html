@@ -1,0 +1,105 @@
+{% extends "building/base.html" %}
+{% load portal_tags %}
+
+{% block title %}Parking and EV charging - {{ PROJECT_META.title }}{% endblock %}
+
+{% block content %}
+<div class="container page">
+  <header class="page-head">
+    <div>
+      <h1>Basement parking</h1>
+      <p>Level B1 at −3,600 mm. {{ summary.slots }} bays: {{ summary.ev_slots }} for EV charging and {{ summary.accessible_slots }} accessible. The rest are standard.</p>
+    </div>
+    <span class="badge plain role-{{ USER_ROLE }}">{% if user.is_staff %}Manager: you can change charger status{% else %}Viewer: read-only{% endif %}</span>
+  </header>
+
+  <div class="stack stack-lg">
+    <div class="kpis compact" aria-label="Parking totals">
+      {% include "building/partials/_kpi.html" with label="Total bays" value=summary.slots icon="parking" use="use-parking" %}
+      {% include "building/partials/_kpi.html" with label="Occupied" value=summary.occupied icon="car" %}
+      {% include "building/partials/_kpi.html" with label="Chargers available" value=summary.chargers_available icon="check-circle" use="st-available" %}
+      {% include "building/partials/_kpi.html" with label="Chargers in use" value=summary.chargers_in_use icon="zap" use="st-in_use" %}
+      {% include "building/partials/_kpi.html" with label="Out of service" value=summary.chargers_offline icon="alert" use="st-offline" %}
+    </div>
+
+    <section aria-labelledby="map-title">
+      <div class="table-tools">
+        <h2 id="map-title">Bay map</h2>
+        <div class="chips" aria-label="Legend">
+          <span class="badge slot-std">Standard</span>
+          <span class="badge slot-ev">EV charging</span>
+          <span class="badge slot-acc">Accessible</span>
+        </div>
+      </div>
+      {% if bay_rows %}
+      <div class="bay-map">
+        {% for row in bay_rows %}
+        <div class="bay-row">
+          <h3>Row {{ row.code }} <span>{{ row.label }}</span></h3>
+          <div class="bays">
+            {% for bay in row.bays %}
+            <div class="bay slot-{{ bay.slot.slot_type|lower }}{% if bay.slot.is_occupied %} occupied{% endif %}" role="group"
+                 aria-label="Bay {{ bay.slot.number }}, {{ bay.slot.get_slot_type_display }}{% if bay.slot.is_occupied %}, occupied{% endif %}">
+              <b>{{ bay.slot.number }}</b>
+              {% if bay.charger %}{% icon 'zap' %}{% elif bay.slot.slot_type == 'ACC' %}{% icon 'accessible' %}{% endif %}
+              <small>{{ bay.slot.get_slot_type_display }}<br>{{ bay.slot.width_mm|num }} × {{ bay.slot.length_mm|num }}</small>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="card empty">{% icon 'parking' %}<strong>No parking bays yet</strong><p>Run <code>python manage.py seed_demo_data</code> to load them.</p></div>
+      {% endif %}
+    </section>
+
+    <section aria-labelledby="list-title" id="chargers">
+      <div class="table-tools">
+        <h2 id="list-title">All bays and chargers</h2>
+        <div class="search">
+          {% icon 'search' %}
+          <input type="search" class="input" data-target="parking-table" placeholder="Filter bays" aria-label="Filter the bay table">
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="table" id="parking-table">
+          <thead>
+            <tr><th scope="col">Bay</th><th scope="col">Type</th><th scope="col">Size (mm)</th><th scope="col">Occupancy</th><th scope="col">Charger</th><th scope="col">Charger status</th></tr>
+          </thead>
+          <tbody>
+            {% for bay in bays %}
+            <tr>
+              <td class="num"><b>{{ bay.slot.number }}</b></td>
+              <td><span class="badge slot-{{ bay.slot.slot_type|lower }}">{{ bay.slot.get_slot_type_display }}</span></td>
+              <td class="num">{{ bay.slot.width_mm|num }} × {{ bay.slot.length_mm|num }}</td>
+              <td>{% if bay.slot.is_occupied %}<span class="badge st-offline">Occupied</span>{% else %}<span class="badge st-available">Vacant</span>{% endif %}</td>
+              {% if bay.charger %}
+              <td class="num">{{ bay.charger.get_charger_type_display }}, {{ bay.charger.power_kw }} kW</td>
+              <td>
+                {% if user.is_staff %}
+                <form method="post" action="{% url 'charger_status' bay.charger.pk %}" class="status-form">
+                  {% csrf_token %}
+                  <label class="sr-only" for="status-{{ bay.charger.pk }}">Status of the charger at bay {{ bay.slot.number }}</label>
+                  <select name="status" id="status-{{ bay.charger.pk }}" class="input sm" data-autosubmit>
+                    {% for value, label in statuses %}<option value="{{ value }}"{% if value == bay.charger.status %} selected{% endif %}>{{ label }}</option>{% endfor %}
+                  </select>
+                  <button type="submit" class="btn btn-secondary btn-sm">Save</button>
+                </form>
+                {% else %}
+                <span class="badge st-{{ bay.charger.status|lower }}">{{ bay.charger.get_status_display }}</span>
+                {% endif %}
+              </td>
+              {% else %}
+              <td class="muted">-</td><td class="muted">-</td>
+              {% endif %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <p class="no-results" data-empty-for="parking-table">No bay matches your filter.</p>
+      </div>
+    </section>
+  </div>
+</div>
+{% endblock %}

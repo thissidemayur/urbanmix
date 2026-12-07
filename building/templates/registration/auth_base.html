@@ -1,0 +1,26 @@
+{% extends "building/base.html" %}
+{% load portal_tags %}
+
+{% block footer %}{% endblock %}
+
+{% block content %}
+<div class="auth">
+  <div class="auth-visual" aria-hidden="true">
+    <svg viewBox="0 0 360 440" fill="none">
+      <path class="draw-line d3" pathLength="1" d="M20 380H340M20 380V60"/>
+      <path class="draw-line" pathLength="1" d="M60 380V150L130 120V380M130 380V50L270 100V380M60 380H270"/>
+      <path class="draw-line" pathLength="1" d="M130 140H270M130 180H270M130 220H270M130 260H270M130 300H270M130 340H270"/>
+      <path class="draw-line d2" pathLength="1" d="M300 100V380M292 100H308M292 380H308"/>
+      <path class="draw-line d3" pathLength="1" d="M60 410H270M60 402V418M270 402V418"/>
+      <text x="312" y="245" fill="#ffa56b" font-size="11" font-family="Inter, system-ui, sans-serif" transform="rotate(-90 312 245)" text-anchor="middle">33,400</text>
+      <text x="165" y="430" fill="#a8cfc0" font-size="11" font-family="Inter, system-ui, sans-serif" text-anchor="middle">30,000</text>
+    </svg>
+    <div class="caption"><strong>{{ PROJECT_META.title }}</strong>B+G+9 building data for {{ PROJECT_META.university }}.</div>
+  </div>
+  <div class="auth-panel">
+    <div class="auth-card">
+      {% block auth_content %}{% endblock %}
+    </div>
+  </div>
+</div>
+{% endblock %}

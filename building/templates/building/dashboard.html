@@ -1,0 +1,121 @@
+{% extends "building/base.html" %}
+{% load static portal_tags %}
+
+{% block title %}Dashboard - {{ PROJECT_META.title }}{% endblock %}
+
+{% block content %}
+<div class="container page">
+  <header class="page-head">
+    <div>
+      <h1>Dashboard</h1>
+      <p>Hello, {{ user.get_username }}. Live totals for the whole building{% if not user.is_staff %}, in read-only mode{% endif %}.</p>
+    </div>
+    <div class="row">
+      <span class="badge plain role-{{ USER_ROLE }}">{% if user.is_staff %}Manager{% else %}Viewer{% endif %}</span>
+      {% if user.is_staff %}
+      <a class="btn btn-primary" href="{% url 'space_add' %}">{% icon 'plus' %} Add space</a>
+      {% endif %}
+    </div>
+  </header>
+
+  {% if not section %}
+  <div class="card empty">
+    {% icon 'database' %}
+    <strong>No building data yet</strong>
+    <p>Load the demonstration data from the command line, then refresh this page:</p>
+    <code>python manage.py seed_demo_data</code>
+  </div>
+  {% else %}
+
+  <div class="stack stack-lg">
+    <div class="kpis" aria-label="Building totals">
+      {% include "building/partials/_kpi.html" with label="Floors" value=summary.floors icon="layers" note="Basement to floor 9" %}
+      {% include "building/partials/_kpi.html" with label="Apartments" value=summary.apartments icon="home" use="use-residential" note="Floors 2 to 9" %}
+      {% include "building/partials/_kpi.html" with label="Spaces" value=summary.spaces icon="table" use="use-commercial" note="Rooms, shops, cores, plant" %}
+      {% include "building/partials/_kpi.html" with label="Car bays" value=summary.slots icon="parking" use="use-parking" note="Basement B1" %}
+      {% include "building/partials/_kpi.html" with label="EV bays" value=summary.ev_slots icon="zap" use="slot-ev" note="7.4 kW chargers" %}
+      {% include "building/partials/_kpi.html" with label="Accessible bays" value=summary.accessible_slots icon="accessible" use="slot-acc" %}
+    </div>
+
+    <div class="dash-grid">
+      <section class="sheet" aria-labelledby="sec-title">
+        <div class="inspector" data-inspector aria-live="polite">
+          <div class="row spread" style="width:100%">
+            <h3 id="sec-title" data-f="title">Building section</h3>
+            <span class="badge" data-f="use"></span>
+          </div>
+          <div class="meta">
+            <span>Level <b data-f="level"></b></span>
+            <span>Height <b data-f="height"></b></span>
+            <span>Spaces <b data-f="spaces"></b></span>
+            <span>Area <b data-f="area"></b></span>
+          </div>
+        </div>
+        <div class="sheet-body">
+          {% include "building/partials/_section_drawing.html" with interactive=True %}
+        </div>
+        <dl class="sheet-foot">
+          <div><dt>Drawing</dt><dd>Section A-A</dd></div>
+          <div><dt>Units</dt><dd>Millimetres</dd></div>
+          <div><dt>Tip</dt><dd>Hover or tab to a floor, press Enter to open it</dd></div>
+        </dl>
+      </section>
+
+      <div class="charts">
+        <section class="card" aria-labelledby="c1">
+          <div class="card-head"><h3 id="c1">Area per floor</h3><p>m², coloured by use</p></div>
+          <div class="chart-box"><canvas id="chart-floors" role="img" aria-label="Bar chart of the modelled area of each floor"></canvas></div>
+          <div class="legend-note">
+            <span class="use-parking"><i></i>Parking</span><span class="use-commercial"><i></i>Commercial</span><span class="use-residential"><i></i>Residential</span>
+          </div>
+        </section>
+        <section class="card" aria-labelledby="c2">
+          <div class="card-head"><h3 id="c2">Area by space type</h3><p>Whole building</p></div>
+          <div class="chart-box"><canvas id="chart-kinds" role="img" aria-label="Doughnut chart of area by space type"></canvas></div>
+        </section>
+        <section class="card" aria-labelledby="c3">
+          <div class="card-head"><h3 id="c3">EV chargers</h3><p>{{ summary.chargers_available }} available, {{ summary.chargers_in_use }} in use, {{ summary.chargers_offline }} out of service</p></div>
+          <div class="chart-box short"><canvas id="chart-chargers" role="img" aria-label="Doughnut chart of EV charger status"></canvas></div>
+        </section>
+      </div>
+    </div>
+
+    <section aria-labelledby="table-title">
+      <div class="table-tools">
+        <h2 id="table-title">Floor-wise summary</h2>
+        <div class="search">
+          {% icon 'search' %}
+          <input type="search" class="input" data-target="floor-summary-table" placeholder="Filter floors" aria-label="Filter the floor table">
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="table" id="floor-summary-table">
+          <thead><tr><th scope="col">Floor</th><th scope="col">Name</th><th scope="col">Use</th><th scope="col">Level (mm)</th><th scope="col" class="r">Spaces</th><th scope="col" class="r">Area (m²)</th></tr></thead>
+          <tbody>
+            {% for row in rows %}
+            <tr>
+              <td><a class="cell-link" href="{% url 'floor_detail' row.floor.code %}">{{ row.floor.code }}</a></td>
+              <td>{{ row.floor.name }}</td>
+              <td><span class="badge use-{{ row.floor.use_type|lower }}">{{ row.floor.get_use_type_display }}</span></td>
+              <td class="num">{{ row.floor.level_mm|level }}</td>
+              <td class="num r">{{ row.space_count }}</td>
+              <td class="num r">{{ row.area_sqm|num:1 }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <p class="no-results" data-empty-for="floor-summary-table">No floor matches your filter.</p>
+      </div>
+    </section>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}
+
+{% block extra_js %}
+{% if section %}
+{{ chart_data|json_script:"dashboard-data" }}
+<script src="{% static 'building/vendor/js/chart.min.js' %}"></script>
+<script src="{% static 'building/js/charts.js' %}"></script>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,6 @@
+{% load portal_tags %}
+<div class="kpi{% if use %} {{ use }}{% endif %}">
+  <div class="kpi-label">{% if icon %}{% icon icon %}{% endif %}{{ label }}</div>
+  <div class="kpi-value">{{ value }}</div>
+  {% if note %}<div class="kpi-note">{{ note }}</div>{% endif %}
+</div>

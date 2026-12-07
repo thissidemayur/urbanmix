@@ -1,0 +1,21 @@
+{% extends "building/base.html" %}
+
+{% block title %}403 No access to this page - {{ PROJECT_META.title }}{% endblock %}
+
+{% block content %}
+<section class="error-page">
+  <div class="container">
+    <div class="code" aria-hidden="true">403</div>
+    <h1>No access to this page</h1>
+    <p>This action needs manager (staff) rights. Viewers have read-only access. If you should be a manager, ask an administrator to tick "Staff status" for your account.</p>
+    <div class="actions">
+      {% if user.is_authenticated %}
+      <a class="btn btn-primary" href="{% url 'dashboard' %}">Go to the dashboard</a>
+      {% else %}
+      <a class="btn btn-primary" href="{% url 'login' %}">Log in</a>
+      {% endif %}
+      <a class="btn btn-secondary" href="{% url 'home' %}">Back to home</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
